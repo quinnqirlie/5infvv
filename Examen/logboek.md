@@ -1,3 +1,12 @@
+30/11:
+Prompt:
+"Hoe kan je bij printen in verschillende regels printen?"
+
+Antwoord (code):
+print(""" eerste regel
+tweede regel
+derde regel """)
+
 27/11:
 Prompt:
 "laat mij deze code kopieren maar zorg dat voor elk stuk zo berekening enzo de juiste if keuze == "1" etc. ervoor staat en dat de tabs kloppen zodat het werkt" (met mijn code met menu)
