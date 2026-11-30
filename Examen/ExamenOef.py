@@ -77,7 +77,7 @@ while True:
 
             print(f"{eten}: €{contributiemarge:.2f} -> {procent:.2f}%") #.2f is twee cijfers na komma
 
-    if keuze == "2":
+    elif keuze == "2":
         totale_omzet = 0
         totale_variabele_kost = 0 #om in de for lus alles samen te tellen
 
@@ -99,9 +99,12 @@ while True:
         print(f"Vaste kosten: {vaste_kosten_per_maand}")
         print(f"Je hebt {winst} euro winst.")
 
-    if keuze == "3":
+    elif keuze == "3":
         marge = producten["burger"]["prijs"] - producten["burger"]["variabele_kost"]
-        break_even = vaste_kosten_per_maand / marge #aantal verkochte burgers om met winst vaste kosten te dekken
+        if marge < 0:
+            print("Je maakt bij deze prijs van burgers verlies, dus kan je je vaste kosten nooit dekken.")
+        else:
+            break_even = vaste_kosten_per_maand / marge #aantal verkochte burgers om met winst vaste kosten te dekken
 
         if break_even > int(break_even):
             break_even = int(break_even) + 1 #naar boven afronden, anders niet volledig gedekt
@@ -110,7 +113,7 @@ while True:
 
         print(f"Je moet {break_even} burgers verkopen om je vaste kosten te dekken.")
 
-    if keuze == "4":
+    elif keuze == "4":
         print(" ")
         print("Je totale omzet per week is:")
         print(f"Week 1: {omzet_per_week(producten, 0)}")
@@ -122,7 +125,7 @@ while True:
         print(f"Week met hoogste omzet: week {beste_week} met {hoogst} euro.")
         print(f"Week met laagste omzet: week {slechtse_week} met {laagst} euro.")
 
-    if keuze == "5":
+    elif keuze == "5":
         product = input("Welk product wil je toevoegen?: ").lower()
         prijs = float(input("Welke prijs heeft je product? Geef bij een kommagetal met een punt: "))
         variabele_kost = float(input("Wat is de variabele_kost bij dit product?: "))
@@ -135,10 +138,11 @@ while True:
         product_toevoegen(product, prijs, variabele_kost, verkocht)
         
 
-    if keuze == "6":
+    elif keuze == "6":
         prijs_veranderen()
-        print(producten)
 
-    if keuze == "7":
+    elif keuze == "7":
         break
 
+    else:   
+        print("Geen geldige keuze.")
