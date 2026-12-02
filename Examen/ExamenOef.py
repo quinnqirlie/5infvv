@@ -62,10 +62,11 @@ while True:
     print("4. Weekomzetten weergeven")
     print("5. Nieuw product toevoegen")
     print("6. Prijs van product aanpassen")
-    print("7. Afsluiten")
-    keuze = input("Kies een optie (1-7): ")
+    print("7. Winsttabel tonen")
+    print("8. Afsluiten")
+    keuze = input("Kies een optie (1-8): ")
     print(" ")
-
+    
     if keuze == "1":
         print("De contributiemarge / winst per product is:")
         for eten, info in producten.items():
@@ -142,6 +143,15 @@ while True:
         prijs_veranderen()
 
     elif keuze == "7":
+        q = 0 #nul beginnen voor teller
+        marge = (producten["burger"]["prijs"]) - (producten["burger"]["variabele_kost"])
+        while q <= 500: #stopt bij 500
+            lengte = q * marge
+            print(f"{q}: " + "█" * int(lengte/100)) #delen door 100, anders te veel blokjes
+            print(" ")
+            q +=50 #teller per 50 aantallen
+
+    elif keuze == "8":
         break
 
     else:   

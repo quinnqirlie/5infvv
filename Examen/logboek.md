@@ -1,3 +1,25 @@
+2/12:
+Mijn prompt
+Waarom wordt bij mijn tekstgrafiek het getal voor ieder blokje herhaald?
+
+Antwoord:
+balk = "█" * int(lengte / 100)
+print(f"{q:3}: {balk}")
+
+2/12:
+Mijn prompt
+Waarom werkt mijn tekstgrafiek niet als ik de lengte bereken door q te vermenigvuldigen met de marge?
+
+Antwoord:
+q = 0
+marge = producten["burger"]["prijs"] - producten["burger"]["variabele_kost"]
+
+while q <= 500:
+    lengte = q * marge
+    print(f"{q}: " + "█" * int(lengte / 100))
+    q += 50
+
+
 30/11:
 Prompt:
 "Hoe kan je bij printen in verschillende regels printen?"
