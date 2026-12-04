@@ -55,7 +55,7 @@ def prijs_veranderen():
 while True:
     
     print(" ")
-    print("----FOOD TRUCK APP----")
+    print("---- FOOD TRUCK APP ----")
     print("1. Contributiemarge weergeven")
     print("2. Maandresultaat weergeven")
     print("3. Break-evenpunt van burgers weergeven")
@@ -142,7 +142,7 @@ while True:
     elif keuze == "6":
         prijs_veranderen()
 
-    elif keuze == "7":
+    elif keuze == "7": #uitbreiding
         q = 0 #nul beginnen voor teller
         marge = (producten["burger"]["prijs"]) - (producten["burger"]["variabele_kost"])
         while q <= 500: #stopt bij 500
@@ -152,6 +152,7 @@ while True:
             q +=50 #teller per 50 aantallen
 
     elif keuze == "8":
+        print("App afgesloten. Tot ziens!")
         break
 
     else:   
