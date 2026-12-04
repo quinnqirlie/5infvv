@@ -55,7 +55,7 @@ def prijs_veranderen():
 while True:
     
     print(" ")
-    print("Food Truck Menu:")
+    print("----FOOD TRUCK APP----")
     print("1. Contributiemarge weergeven")
     print("2. Maandresultaat weergeven")
     print("3. Break-evenpunt van burgers weergeven")
